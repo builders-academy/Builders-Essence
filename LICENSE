@@ -1,21 +1,32 @@
-MIT License
+MODPACK USE AND DISTRIBUTION LICENSE
+Version 1.0 — 21/03/2026
 
-Copyright (c) 2026 Builders Academy
+1. ACCEPTANCE OF TERMS
+By downloading, installing, or using this modpack (hereinafter, "the Modpack"), the user agrees to comply with the terms and conditions set forth in this license.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+2. PROPRIETARY CONTENT AND INTELLECTUAL PROPERTY
+This Modpack contains configuration files, scripts, and specifically a Resource Pack (Builders Essence, hereinafter, "the Resourcepack") which are the exclusive property of Builders Academy.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+All rights to the art, textures, models, sounds, and files contained within the Resource Pack folder of this project are strictly reserved.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+PROHIBITION OF REDISTRIBUTION: The redistribution, re-uploading, sale, or modification of the included Resource Pack, whether individually or as part of another package, is strictly prohibited without prior written consent from the authors.
+
+3. THIRD-PARTY CONTENT (MODS)
+The Modpack is a compilation of modifications (Mods) developed by third parties.
+
+The copyrights for each individual mod (.jar) belong to their respective creators.
+
+This Modpack is distributed in compliance with the original licenses of said authors (MIT, GNU, Creative Commons, etc.) and does not claim ownership over any third-party files.
+
+4. USAGE LIMITATIONS
+Personal Use: A limited, non-exclusive, and royalty-free license is granted for the personal and private use of the Modpack.
+
+Commercial Use: Any commercial use of the Modpack or its proprietary resources (Resource Pack) that violates the Mojang Studios EULA or the rights of the authors is strictly prohibited.
+
+Public Servers: If you wish to use this Modpack or its Resource Pack for a public server outside of our official network, you must request coordination permission.
+
+5. DISCLAIMER OF LIABILITY
+The Modpack is provided "as is," without warranty of any kind. The authors are not responsible for any software damage, data loss, or incompatibilities that may arise from its use.
+
+BuildersAcademy
+Contact: hello@academystudios.net
